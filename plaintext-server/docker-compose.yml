@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_WHITELIST: "/v1,/v1/*,/health,/.well-known/*"
 
   server:
-    image: ghcr.io/backmeupplz/plaintext-server:0.1.19@sha256:6d12df2444f9cb3378b775d98228d03496e5c10f151c023893d3f9a1cc531cc9
+    image: ghcr.io/backmeupplz/plaintext-server:0.1.20@sha256:9cf6964981ffbfd2b34765a04b83120235c41d7e98c9e1c5f0bea7c08ff46198
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
